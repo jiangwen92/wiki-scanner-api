@@ -57,6 +57,7 @@ def get_all_docs(token, space_id, parent_token=None, parent_title="",
                     "breadcrumb": breadcrumb,
                     "creator": node.get("node_creator", ""),
                     "depth": depth,
+                    "edit_time": node.get("obj_edit_time", ""),
                 })
 
             if node.get("has_child"):
