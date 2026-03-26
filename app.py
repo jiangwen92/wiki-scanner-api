@@ -4,7 +4,7 @@ import time
 
 app = Flask(__name__)
 
-MAX_TIME_SECONDS = 25
+MAX_TIME_SECONDS = 55
 
 
 def get_all_docs(token, space_id, parent_token=None, parent_title="",
